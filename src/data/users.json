@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@testmanager.com",
+      "password": "admin123",
+      "fullName": "Алексей Иванов",
+      "role": "admin",
+      "avatar": ""
+    },
+    {
+      "id": "2",
+      "username": "tester1",
+      "email": "tester1@testmanager.com",
+      "password": "test123",
+      "fullName": "Мария Петрова",
+      "role": "tester",
+      "avatar": ""
+    },
+    {
+      "id": "3",
+      "username": "manager1",
+      "email": "manager1@testmanager.com",
+      "password": "manager123",
+      "fullName": "Дмитрий Сидоров",
+      "role": "manager",
+      "avatar": ""
+    }
+  ]
+}

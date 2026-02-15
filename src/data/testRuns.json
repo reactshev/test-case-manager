@@ -1,0 +1,83 @@
+{
+  "testRuns": [
+    {
+      "id": "RUN001",
+      "projectId": "1",
+      "name": "Регрессионное тестирование",
+      "description": "Полный цикл регрессионного тестирования",
+      "createdAt": "2024-01-25T10:00:00Z",
+      "startedAt": "2024-01-26T09:00:00Z",
+      "completedAt": null,
+      "status": "in_progress",
+      "assignedTo": ["1", "2"],
+      "testCases": [
+        {
+          "testCaseId": "TC001",
+          "status": "passed",
+          "executedBy": "2",
+          "executedAt": "2024-01-26T10:30:00Z",
+          "actualResult": "Пользователь успешно авторизован",
+          "comment": "Все шаги выполнены успешно"
+        },
+        {
+          "testCaseId": "TC002",
+          "status": "failed",
+          "executedBy": "2",
+          "executedAt": "2024-01-26T11:00:00Z",
+          "actualResult": "Сообщение об ошибке не отображается",
+          "comment": "Найден баг - отсутствует валидация на стороне клиента"
+        },
+        {
+          "testCaseId": "TC003",
+          "status": "blocked",
+          "executedBy": null,
+          "executedAt": null,
+          "actualResult": "",
+          "comment": "Блокирован из-за недоступности тестового окружения"
+        }
+      ]
+    },
+    {
+      "id": "RUN002",
+      "projectId": "1",
+      "name": "Smoke тестирование",
+      "description": "Быстрая проверка основного функционала перед релизом",
+      "createdAt": "2024-01-28T14:00:00Z",
+      "startedAt": "2024-01-28T15:00:00Z",
+      "completedAt": "2024-01-28T16:30:00Z",
+      "status": "completed",
+      "assignedTo": ["1"],
+      "testCases": [
+        {
+          "testCaseId": "TC001",
+          "status": "passed",
+          "executedBy": "1",
+          "executedAt": "2024-01-28T15:15:00Z",
+          "actualResult": "Авторизация работает корректно",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "RUN003",
+      "projectId": "2",
+      "name": "Тестирование мобильного функционала",
+      "description": "Проверка работы приложения на различных устройствах",
+      "createdAt": "2024-01-20T09:00:00Z",
+      "startedAt": null,
+      "completedAt": null,
+      "status": "planned",
+      "assignedTo": ["2", "3"],
+      "testCases": [
+        {
+          "testCaseId": "TC004",
+          "status": "not_executed",
+          "executedBy": null,
+          "executedAt": null,
+          "actualResult": "",
+          "comment": ""
+        }
+      ]
+    }
+  ]
+}
